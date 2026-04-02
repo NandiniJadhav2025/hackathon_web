@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seminar & Hackathon Registration</title>
+
+<style>
+:root {
+  --primary: #4f46e5;
+  --accent: #06b6d4;
+  --bg: #0f172a;
+  --text: #e2e8f0;
+  --card: #1e293b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+}
+
+header h1 {
+  font-size: 40px;
+}
+
+header p {
+  margin-top: 10px;
+}
+
+/* EVENT SECTION */
+.event {
+  padding: 50px;
+  text-align: center;
+}
+
+.event-details {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.box {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-10px);
+  background: var(--primary);
+}
+
+/* FORM */
+.form-section {
+  padding: 50px;
+  text-align: center;
+}
+
+form {
+  background: var(--card);
+  padding: 30px;
+  border-radius: 15px;
+  width: 320px;
+  margin: auto;
+}
+
+input, select, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: var(--primary);
+}
+
+/* SUCCESS MESSAGE */
+#success {
+  display: none;
+  margin-top: 15px;
+  color: #22c55e;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #020617;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Tech Seminar & Hackathon 2026</h1>
+  <p>Register now and showcase your innovation 🚀</p>
+</header>
+
+<section class="event">
+  <h2>Event Details</h2>
+  <div class="event-details">
+
+    <div class="box">
+      <h3>📅 Date</h3>
+      <p>15 May 2026</p>
+    </div>
+
+    <div class="box">
+      <h3>📍 Location</h3>
+      <p>College Campus</p>
+    </div>
+
+    <div class="box">
+      <h3>⏰ Time</h3>
+      <p>10:00 AM - 5:00 PM</p>
+    </div>
+
+    <div class="box">
+      <h3>🏆 Prize</h3>
+      <p>Exciting Rewards</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="form-section">
+  <h2>Register Now</h2>
+
+  <form onsubmit="return registerUser()">
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="tel" placeholder="Mobile Number" required>
+
+    <select required>
+      <option value="">Select Event</option>
+      <option>Seminar</option>
+      <option>Hackathon</option>
+    </select>
+
+    <textarea placeholder="Your Idea / Topic"></textarea>
+
+    <button type="submit">Submit Registration</button>
+
+    <p id="success">✅ Registration Successful!</p>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Tech Event | All Rights Reserved</p>
+</footer>
+
+<script>
+function registerUser() {
+  document.getElementById("success").style.display = "block";
+  return false;
+}
+</script>
+
+</body>
+</html>
